@@ -1,0 +1,5 @@
+mountpoints:
+  /:
+    url: "hhttps://drive.google.com/drive/folders/13MOEWW3xghoAtJ797Rmo6N5F-IvEH1fh
+    type: "markup"
+    suffix: ".html"
